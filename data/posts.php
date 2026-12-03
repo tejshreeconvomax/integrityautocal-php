@@ -10,3 +10,4 @@ function find_post(string $slug): ?array
     }
     return null;
 }
+

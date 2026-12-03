@@ -7,3 +7,8 @@ header button[aria-expanded="true"] span:last-child { transform: rotate(-45deg);
 #contact button[aria-pressed="true"] > span:first-child { border-color: #e10600; background: #e10600; }
 #contact button[aria-pressed="true"] > span:first-child::after { content: '✓'; color: #fff; font-size: 14px; }
 .php-form-status { margin-top: 1rem; color: #fff; }
+
+/* CSS3 equivalents for the 404 page's layout. */
+.page-not-found-001 { min-height: 100vh; }
+.page-not-found-002 { padding-block: 12rem; }
+

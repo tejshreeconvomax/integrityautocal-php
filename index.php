@@ -13,7 +13,7 @@ if (PHP_SAPI === 'cli-server') {
     }
 }
 
-require __DIR__ . '/components/bootstrap.php';
+require __DIR__ . '/app/bootstrap.php';
 
 $path = trim(parse_url($_SERVER['REQUEST_URI'] ?? '/', PHP_URL_PATH) ?? '/', '/');
 $routes = [
@@ -25,11 +25,11 @@ $routes = [
 ];
 if (isset($routes[$path])) {
     if (str_starts_with($path, 'blog/')) $post = find_post(substr($path, 5));
-    require __DIR__ . '/pages/reference/' . $routes[$path] . '.php';
+    require __DIR__ . '/pages/' . $routes[$path] . '.php';
     exit;
 }
 
 http_response_code(404);
-require __DIR__ . '/components/reference/head.php';
+require __DIR__ . '/components/layout/head.php';
 ?>
-<main class="bg-ink text-off min-h-screen"><?php require __DIR__ . '/components/reference/nav.php'; require __DIR__ . '/components/reference/mobile-menu.php'; ?><section class="mx-auto max-w-[1600px] px-6 py-48 md:px-12"><p class="text-red">404</p><h1>PAGE NOT FOUND<span class="text-red">.</span></h1><p class="mt-6">The page you requested does not exist.</p><a class="mt-8 inline-block bg-red px-6 py-4 text-white" href="/">Back home →</a></section><?php require __DIR__ . '/components/reference/footer.php'; ?></main><script src="/assets/js/reference.js" defer></script></body></html>
+<main class="page-not-found-001"><?php require __DIR__ . '/components/layout/nav.php'; require __DIR__ . '/components/layout/mobile-menu.php'; ?><section class="page-not-found-002"><p class="page-not-found-003">404</p><h1>PAGE NOT FOUND<span class="page-not-found-003">.</span></h1><p class="page-not-found-004">The page you requested does not exist.</p><a class="page-not-found-005" href="/">Back home →</a></section><?php require __DIR__ . '/components/layout/footer.php'; ?></main><script src="/assets/js/site.js" defer></script></body></html>

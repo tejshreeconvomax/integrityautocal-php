@@ -1,0 +1,76 @@
+.contact-page-hero {
+  isolation: isolate;
+  background: #090909;
+  border-bottom: 1px solid #ffffff1a;
+  align-items: center;
+  min-height: min(720px, 100svh);
+  padding: 7rem 0 3rem;
+  display: flex;
+  position: relative;
+  overflow: hidden;
+}
+.contact-page-heroImage {
+  z-index: -2;
+  object-fit: cover;
+  object-position: center;
+}
+.contact-page-heroOverlay {
+  z-index: -1;
+  background:
+    linear-gradient(90deg, #050505f5, #050505d1 43%, #05050540),
+    linear-gradient(#0000 65%, #0a0a0a);
+  position: absolute;
+  inset: 0;
+}
+.contact-page-heroContent {
+  width: 100%;
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 0 3rem;
+}
+.contact-page-contactPage .contact-page-heroTitle {
+  letter-spacing: -0.025em;
+  color: #fff;
+  text-shadow: 0 10px 40px #0009;
+  margin-top: 1.5rem;
+  font-size: clamp(3rem, 6.5vw, 7.5rem);
+  line-height: 0.9;
+}
+.contact-page-heroTitle span {
+  white-space: nowrap;
+  display: block;
+}
+.contact-page-process {
+  background:
+    linear-gradient(90deg, #0a0a0af7, #0a0a0adb),
+    url(/assets/images/paint-detail.webp) 50% / cover;
+}
+.contact-page-reviews {
+  background:
+    linear-gradient(90deg, #0a0a0af0, #370403d6),
+    url(/assets/images/wheel-detail.webp) 50% / cover;
+}
+.contact-page-contactPage > section:last-of-type img {
+  opacity: 0.5;
+}
+@media (max-width: 767px) {
+  .contact-page-hero {
+    min-height: min(640px, 100svh);
+    padding: 7rem 0 3rem;
+  }
+  .contact-page-heroContent {
+    padding: 0 1.5rem;
+  }
+  .contact-page-contactPage .contact-page-heroTitle {
+    font-size: clamp(2.1rem, 9vw, 4rem);
+  }
+  .contact-page-heroImage {
+    object-position: 60% center;
+  }
+  .contact-page-heroOverlay {
+    background:
+      linear-gradient(90deg, #050505eb, #05050585),
+      linear-gradient(#0000 60%, #0a0a0a);
+  }
+}
+
