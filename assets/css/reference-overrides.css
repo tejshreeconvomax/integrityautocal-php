@@ -1,0 +1,9 @@
+/* Interactions restored by the standalone JavaScript controller. */
+#mobile-menu.is-open { opacity: 1; pointer-events: auto; }
+#mobile-menu.is-open ~ * { pointer-events: auto; }
+header button[aria-expanded="true"] span:first-child { transform: rotate(45deg); }
+header button[aria-expanded="true"] span:last-child { transform: rotate(-45deg); }
+#contact button[aria-pressed="true"] { border-color: #e10600; background: rgba(225,6,0,.2); color: #fff; }
+#contact button[aria-pressed="true"] > span:first-child { border-color: #e10600; background: #e10600; }
+#contact button[aria-pressed="true"] > span:first-child::after { content: '✓'; color: #fff; font-size: 14px; }
+.php-form-status { margin-top: 1rem; color: #fff; }
