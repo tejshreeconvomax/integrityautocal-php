@@ -12,3 +12,14 @@ header button[aria-expanded="true"] span:last-child { transform: rotate(-45deg);
 .page-not-found-001 { min-height: 100vh; }
 .page-not-found-002 { padding-block: 12rem; }
 
+.ceramic-hero-image {
+  background-size: cover;
+  background-position: center 35%;
+  background-repeat: no-repeat;
+}
+
+@media (max-width: 767px) {
+  .ceramic-hero-image {
+    background-position: 43% center;
+  }
+}

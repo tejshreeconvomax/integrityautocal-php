@@ -147,7 +147,7 @@
                         </div>
                     </a></li>
                 <li><a class="related-service-card" href="/#services">
-                        <div class="related-service-image"><img alt="" loading="lazy" decoding="async" data-nimg="fill" class="related-service-photo" style="position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;color:transparent" src="/assets/images/mobile-service.webp"><span class="page-redondo-beach-032">/ <!-- -->06</span></div>
+                        <div class="related-service-image"><img alt="Technicians washing a boat" loading="lazy" decoding="async" data-nimg="fill" class="related-service-photo" style="position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;color:transparent" src="/assets/images/boat-detailing-wash.webp"><span class="page-redondo-beach-032">/ <!-- -->06</span></div>
                         <div class="related-service-content">
                             <h3 class="related-service-title">Boat Detailing</h3>
                             <p class="related-service-description">Clean and care for your boat’s exterior.</p><span class="page-redondo-beach-033">Ask About a Service</span><span class="related-service-arrow" aria-hidden="true"><svg viewbox="0 0 24 24" class="page-redondo-beach-034" fill="none" stroke="currentColor" stroke-width="2">

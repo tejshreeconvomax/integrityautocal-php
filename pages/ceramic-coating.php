@@ -34,7 +34,7 @@
                     </svg></span><span class="page-ceramic-coating-006">Request a quote</span><span class="page-ceramic-coating-007">Request a quote</span></a></nav>
     </aside>
     <section id="service-home" class="page-ceramic-coating-009">
-        <div class="page-ceramic-coating-010" style="background-image:url('/assets/images/bmw-hero.webp');background-size:cover;background-position:center"></div>
+        <div class="page-ceramic-coating-010 ceramic-hero-image" style="background-image:url('/assets/images/ceramic-coating-hero-suv.webp')"></div>
         <div class="page-ceramic-coating-011"></div>
         <div class="page-ceramic-coating-012"></div>
         <div class="page-ceramic-coating-013">
@@ -42,7 +42,7 @@
                 <div class="page-ceramic-coating-015">
                     <h1 class="page-ceramic-coating-016">CERAMIC<br class="page-ceramic-coating-017"> <!-- -->COATING<span class="page-ceramic-coating-018">.</span></h1>
                     <p class="page-ceramic-coating-019">Protect your vehicle’s finish and enjoy a glossier appearance with a professionally applied ceramic coating. Contact us to discuss your vehicle, preparation needs, and available options.</p>
-                    <div class="page-ceramic-coating-020"><a href="#contact" class="page-ceramic-coating-021">Request a Ceramic Coating Quote<svg viewbox="0 0 24 24" class="page-ceramic-coating-022" fill="none" stroke="currentColor" stroke-width="2">
+                    <div class="page-ceramic-coating-020"><a href="#contact" class="page-ceramic-coating-021">Request a Quote<svg viewbox="0 0 24 24" class="page-ceramic-coating-022" fill="none" stroke="currentColor" stroke-width="2">
                                 <path d="M5 12h14M13 5l7 7-7 7"></path>
                             </svg></a><a href="tel:+13236888846" class="page-ceramic-coating-023"><svg aria-hidden="true" viewbox="0 0 24 24" class="page-ceramic-coating-024" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                                 <path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.4 19.4 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7l.1.8.3 1.6.6 2.3a2 2 0 0 1-.5 2.1L8 9.3a16 16 0 0 0 6.7 6.7l1.2-1.2a2 2 0 0 1 2.1-.5c.7.3 1.5.5 2.3.6a2 2 0 0 1 1.7 2Z"></path>
@@ -54,8 +54,8 @@
     <section id="protection" class="page-ceramic-coating-025">
         <div class="page-ceramic-coating-026">
             <div class="page-ceramic-coating-027">
-                <div class="page-ceramic-coating-028"><img alt="Close-up of a detailed wheel and bodywork" loading="lazy" decoding="async" data-nimg="fill" class="page-ceramic-coating-029" style="position:absolute;height:100%;width:100%;left:0;top:0;right:0;bottom:0;color:transparent" src="/assets/images/wheel-detail.webp">
-                    <div class="page-ceramic-coating-030"></div><span class="page-ceramic-coating-031"></span><span class="page-ceramic-coating-032"></span><span class="page-ceramic-coating-033"></span><span class="page-ceramic-coating-034"></span>
+                <div class="page-ceramic-coating-028"><video class="page-ceramic-coating-029" style="position:absolute;height:100%;width:100%;left:0;top:0;object-fit:cover" autoplay muted loop playsinline controls preload="metadata" poster="/assets/images/wheel-detail.webp" aria-label="Ceramic coating service video"><source src="/assets/videos/ceramic-coating-application.mp4" type="video/mp4">Your browser does not support video playback.</video>
+                    <div class="page-ceramic-coating-030" style="pointer-events:none"></div><span class="page-ceramic-coating-031" style="pointer-events:none"></span><span class="page-ceramic-coating-032" style="pointer-events:none"></span><span class="page-ceramic-coating-033" style="pointer-events:none"></span><span class="page-ceramic-coating-034" style="pointer-events:none"></span>
                 </div>
             </div>
             <div class="page-ceramic-coating-035">
