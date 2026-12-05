@@ -35,7 +35,7 @@
             <div class="page-redondo-beach-014">
                 <div class="page-redondo-beach-015">
                     <div class="page-redondo-beach-016"><span class="page-redondo-beach-017"></span><span>Auto detailing · Redondo Beach, CA</span></div>
-                    <h1 class="page-redondo-beach-018" style="font-size:min(var(--font-size-h1), 9vw)">REDONDO BEACH<span class="page-redondo-beach-019">.</span></h1>
+                    <h1 class="page-redondo-beach-018">REDONDO BEACH<span class="page-redondo-beach-019">.</span></h1>
                     <p class="page-redondo-beach-020">Integrity Auto Salon offers ceramic coating, paint correction, detailing, window tint, and boat detailing for customers in Redondo Beach. Tell us what your vehicle needs, and we’ll discuss the available service options.</p>
                     <div class="page-redondo-beach-021"><a href="#book" class="page-redondo-beach-022">Request a Quote<svg viewbox="0 0 24 24" class="page-redondo-beach-023" fill="none" stroke="currentColor" stroke-width="2">
                                 <path d="M5 12h14M13 5l7 7-7 7"></path>
@@ -57,28 +57,28 @@
                     <div class="vehicle-care-cardTop">
                         <div class="vehicle-care-icon"><img alt="" loading="lazy" width="91" height="91" decoding="async" data-nimg="1" style="color:transparent" src="/assets/images/icons/ceramic-coating.png"></div><span class="vehicle-care-number"><span>01</span></span>
                     </div>
-                    <h3 class="vehicle-care-title">Ceramic coating</h3><span class="vehicle-care-underline" aria-hidden="true"></span>
+                    <p class="vehicle-care-title">Ceramic coating</p><span class="vehicle-care-underline" aria-hidden="true"></span>
                     <p class="vehicle-care-description">Add gloss and a protective layer that can make cleaning easier.</p>
                 </article>
                 <article class="vehicle-care-card">
                     <div class="vehicle-care-cardTop">
                         <div class="vehicle-care-icon"><img alt="" loading="lazy" width="134" height="101" decoding="async" data-nimg="1" style="color:transparent" src="/assets/images/icons/paint-correction.png"></div><span class="vehicle-care-number"><span>02</span></span>
                     </div>
-                    <h3 class="vehicle-care-title">Paint correction</h3><span class="vehicle-care-underline" aria-hidden="true"></span>
+                    <p class="vehicle-care-title">Paint correction</p><span class="vehicle-care-underline" aria-hidden="true"></span>
                     <p class="vehicle-care-description">Address the appearance of suitable swirls, haze, and other imperfections.</p>
                 </article>
                 <article class="vehicle-care-card">
                     <div class="vehicle-care-cardTop">
                         <div class="vehicle-care-icon"><img alt="" loading="lazy" width="84" height="88" decoding="async" data-nimg="1" style="color:transparent" src="/assets/images/icons/interior-exterior-detailing.png"></div><span class="vehicle-care-number"><span>03</span></span>
                     </div>
-                    <h3 class="vehicle-care-title">Interior and exterior detailing</h3><span class="vehicle-care-underline" aria-hidden="true"></span>
+                    <p class="vehicle-care-title">Interior and exterior detailing</p><span class="vehicle-care-underline" aria-hidden="true"></span>
                     <p class="vehicle-care-description">Keep the surfaces you see and use regularly clean and cared for.</p>
                 </article>
                 <article class="vehicle-care-card">
                     <div class="vehicle-care-cardTop">
-                        <div class="vehicle-care-icon"><img alt="" loading="lazy" width="69" height="82" decoding="async" data-nimg="1" style="color:transparent" src="/assets/images/icons/service-options.png"></div><span class="vehicle-care-number"><span>04</span></span>
+                        <div class="vehicle-care-icon"><img alt="" loading="lazy" width="82" height="82" decoding="async" src="/assets/images/icons/red-wrench.png"></div><span class="vehicle-care-number"><span>04</span></span>
                     </div>
-                    <h3 class="vehicle-care-title">Service options</h3><span class="vehicle-care-underline" aria-hidden="true"></span>
+                    <p class="vehicle-care-title">Service options</p><span class="vehicle-care-underline" aria-hidden="true"></span>
                     <p class="vehicle-care-description">Contact us to confirm which services are available at your location.</p>
                 </article>
             </div>

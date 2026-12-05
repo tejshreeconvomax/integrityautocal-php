@@ -164,7 +164,7 @@
                     <li><button type="button" class="page-ceramic-coating-062" data-protocol-step="0" aria-pressed="true"><span class="page-ceramic-coating-063"></span>
                             <div class="page-ceramic-coating-064"><span class="page-ceramic-coating-065">01</span>
                                 <div class="page-ceramic-coating-066">
-                                    <h3 class="page-ceramic-coating-067">Consultation and assessment</h3>
+                                    <span class="page-ceramic-coating-067 protocol-step-label">Consultation and assessment</span>
                                 </div><span class="page-ceramic-coating-068"><svg viewbox="0 0 24 24" class="page-ceramic-coating-069" fill="none" stroke="currentColor" stroke-width="2">
                                         <path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="square"></path>
                                     </svg></span>
@@ -173,7 +173,7 @@
                     <li><button type="button" class="page-ceramic-coating-070" data-protocol-step="1" aria-pressed="false"><span class="page-ceramic-coating-071"></span>
                             <div class="page-ceramic-coating-064"><span class="page-ceramic-coating-072">02</span>
                                 <div class="page-ceramic-coating-066">
-                                    <h3 class="page-ceramic-coating-073">Cleaning and preparation</h3>
+                                    <span class="page-ceramic-coating-073 protocol-step-label">Cleaning and preparation</span>
                                 </div><span class="page-ceramic-coating-074"><svg viewbox="0 0 24 24" class="page-ceramic-coating-069" fill="none" stroke="currentColor" stroke-width="2">
                                         <path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="square"></path>
                                     </svg></span>
@@ -182,7 +182,7 @@
                     <li><button type="button" class="page-ceramic-coating-070" data-protocol-step="2" aria-pressed="false"><span class="page-ceramic-coating-071"></span>
                             <div class="page-ceramic-coating-064"><span class="page-ceramic-coating-072">03</span>
                                 <div class="page-ceramic-coating-066">
-                                    <h3 class="page-ceramic-coating-073">Paint correction, if selected</h3>
+                                    <span class="page-ceramic-coating-073 protocol-step-label">Paint correction, if selected</span>
                                 </div><span class="page-ceramic-coating-074"><svg viewbox="0 0 24 24" class="page-ceramic-coating-069" fill="none" stroke="currentColor" stroke-width="2">
                                         <path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="square"></path>
                                     </svg></span>
@@ -191,7 +191,7 @@
                     <li><button type="button" class="page-ceramic-coating-070" data-protocol-step="3" aria-pressed="false"><span class="page-ceramic-coating-071"></span>
                             <div class="page-ceramic-coating-064"><span class="page-ceramic-coating-072">04</span>
                                 <div class="page-ceramic-coating-066">
-                                    <h3 class="page-ceramic-coating-073">Coating application</h3>
+                                    <span class="page-ceramic-coating-073 protocol-step-label">Coating application</span>
                                 </div><span class="page-ceramic-coating-074"><svg viewbox="0 0 24 24" class="page-ceramic-coating-069" fill="none" stroke="currentColor" stroke-width="2">
                                         <path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="square"></path>
                                     </svg></span>
@@ -200,7 +200,7 @@
                     <li><button type="button" class="page-ceramic-coating-070" data-protocol-step="4" aria-pressed="false"><span class="page-ceramic-coating-071"></span>
                             <div class="page-ceramic-coating-064"><span class="page-ceramic-coating-072">05</span>
                                 <div class="page-ceramic-coating-066">
-                                    <h3 class="page-ceramic-coating-073">Aftercare</h3>
+                                    <span class="page-ceramic-coating-073 protocol-step-label">Aftercare</span>
                                 </div><span class="page-ceramic-coating-074"><svg viewbox="0 0 24 24" class="page-ceramic-coating-069" fill="none" stroke="currentColor" stroke-width="2">
                                         <path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="square"></path>
                                     </svg></span>
@@ -309,7 +309,7 @@
                         <details class="page-ceramic-coating-113">
                             <summary class="page-ceramic-coating-114">
                                 <div class="page-ceramic-coating-115"><span class="page-ceramic-coating-116">01</span>
-                                    <h3 class="page-ceramic-coating-117">How long does a ceramic coating last?</h3>
+                                    <span class="page-ceramic-coating-117">How long does a ceramic coating last?</span>
                                 </div><span class="page-ceramic-coating-118"><svg viewbox="0 0 24 24" class="page-ceramic-coating-069" fill="none" stroke="currentColor" stroke-width="2">
                                         <path d="M12 5v14M5 12h14"></path>
                                     </svg></span>
@@ -321,7 +321,7 @@
                         <details class="page-ceramic-coating-113">
                             <summary class="page-ceramic-coating-114">
                                 <div class="page-ceramic-coating-115"><span class="page-ceramic-coating-116">02</span>
-                                    <h3 class="page-ceramic-coating-117">Does ceramic coating prevent scratches?</h3>
+                                    <span class="page-ceramic-coating-117">Does ceramic coating prevent scratches?</span>
                                 </div><span class="page-ceramic-coating-118"><svg viewbox="0 0 24 24" class="page-ceramic-coating-069" fill="none" stroke="currentColor" stroke-width="2">
                                         <path d="M12 5v14M5 12h14"></path>
                                     </svg></span>
@@ -333,7 +333,7 @@
                         <details class="page-ceramic-coating-113">
                             <summary class="page-ceramic-coating-114">
                                 <div class="page-ceramic-coating-115"><span class="page-ceramic-coating-116">03</span>
-                                    <h3 class="page-ceramic-coating-117">Does my vehicle need paint correction first?</h3>
+                                    <span class="page-ceramic-coating-117">Does my vehicle need paint correction first?</span>
                                 </div><span class="page-ceramic-coating-118"><svg viewbox="0 0 24 24" class="page-ceramic-coating-069" fill="none" stroke="currentColor" stroke-width="2">
                                         <path d="M12 5v14M5 12h14"></path>
                                     </svg></span>
@@ -345,7 +345,7 @@
                         <details class="page-ceramic-coating-113">
                             <summary class="page-ceramic-coating-114">
                                 <div class="page-ceramic-coating-115"><span class="page-ceramic-coating-116">04</span>
-                                    <h3 class="page-ceramic-coating-117">How should I care for a coated vehicle?</h3>
+                                    <span class="page-ceramic-coating-117">How should I care for a coated vehicle?</span>
                                 </div><span class="page-ceramic-coating-118"><svg viewbox="0 0 24 24" class="page-ceramic-coating-069" fill="none" stroke="currentColor" stroke-width="2">
                                         <path d="M12 5v14M5 12h14"></path>
                                     </svg></span>
@@ -357,7 +357,7 @@
                         <details class="page-ceramic-coating-113">
                             <summary class="page-ceramic-coating-114">
                                 <div class="page-ceramic-coating-115"><span class="page-ceramic-coating-116">05</span>
-                                    <h3 class="page-ceramic-coating-117">Is mobile ceramic coating available?</h3>
+                                    <span class="page-ceramic-coating-117">Is mobile ceramic coating available?</span>
                                 </div><span class="page-ceramic-coating-118"><svg viewbox="0 0 24 24" class="page-ceramic-coating-069" fill="none" stroke="currentColor" stroke-width="2">
                                         <path d="M12 5v14M5 12h14"></path>
                                     </svg></span>

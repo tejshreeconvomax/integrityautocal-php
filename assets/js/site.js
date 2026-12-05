@@ -22,7 +22,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (active) link.setAttribute('aria-current', activePath.includes('#') ? 'location' : 'page');
     else link.removeAttribute('aria-current');
     const underline = link.querySelector('span');
-    if (underline) underline.style.scale = active ? '1' : '0 1';
+    if (underline && !link.closest('#mobile-menu')) underline.style.scale = active ? '1' : '0 1';
     if (link.closest('#mobile-menu')) {
       link.style.borderColor = active ? '#e10600' : '';
       link.style.color = active ? '#e10600' : '';

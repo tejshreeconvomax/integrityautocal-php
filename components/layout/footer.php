@@ -4,7 +4,7 @@
         <section class="site-footer-004"><a class="site-footer-005" aria-label="Integrity Auto Salon — Home" href="/"><img alt="Integrity Auto Salon" loading="lazy" width="240" height="60" decoding="async" data-nimg="1" class="site-footer-006" style="color:transparent" src="/assets/images/logo.webp"></a>
             <div class="site-footer-007">
                 <div class="site-footer-008">
-                    <h2 class="site-footer-009">Company information</h2><span class="site-footer-010"></span>
+                    <p class="site-footer-009">Company information</p><span class="site-footer-010"></span>
                 </div>
                 <p class="site-footer-011">Ceramic coating, paint correction, detailing, tint and marine care in Redondo Beach — serving the greater South Bay since Mike opened the doors.</p>
             </div>
@@ -32,7 +32,7 @@
         </section>
         <section class="site-footer-020">
             <div class="site-footer-008">
-                <h2 class="site-footer-009">Services</h2><span class="site-footer-010"></span>
+                <p class="site-footer-009">Services</p><span class="site-footer-010"></span>
             </div>
             <ul class="site-footer-021">
                 <li><a class="site-footer-022" href="/services/ceramic-coating">Ceramic Coating</a></li>
@@ -45,7 +45,7 @@
         </section>
         <section class="site-footer-023">
             <div class="site-footer-008">
-                <h2 class="site-footer-009">Service areas</h2><span class="site-footer-010"></span>
+                <p class="site-footer-009">Service areas</p><span class="site-footer-010"></span>
             </div>
             <ul class="site-footer-024">
                 <li><a class="site-footer-022" href="/areas/redondo-beach">Redondo Beach<!-- -->, CA</a></li>
@@ -59,7 +59,7 @@
         </section>
         <section class="site-footer-025">
             <div class="site-footer-008">
-                <h2 class="site-footer-009">Quick links</h2><span class="site-footer-010"></span>
+                <p class="site-footer-009">Quick links</p><span class="site-footer-010"></span>
             </div>
             <ul class="site-footer-026">
                 <li><a class="site-footer-022" href="/">Home</a></li>
@@ -74,6 +74,6 @@
         </section>
     </div>
     <div class="site-footer-029">
-        <div class="site-footer-030"><span>© 2026 Integrity Auto Salon · All rights reserved · Redondo Beach, CA</span></div>
+        <div class="site-footer-030"><span>© 2026 Integrity Auto Salon · All rights reserved</span></div>
     </div>
 </footer>

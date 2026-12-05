@@ -3,7 +3,7 @@
     <section class="contact-popup__dialog" role="dialog" aria-modal="true" aria-labelledby="contact-popup-title">
         <button type="button" class="contact-popup__close" data-contact-popup-close aria-label="Close contact form">×</button>
         <p class="contact-popup__eyebrow">Integrity Auto Salon</p>
-        <h2 id="contact-popup-title">Request a quote<span>.</span></h2>
+        <p id="contact-popup-title">Request a quote<span>.</span></p>
         <p class="contact-popup__intro">Share a few details and we’ll discuss the right service for your vehicle.</p>
         <form id="contact-popup-form" class="contact-popup__form">
             <div class="contact-popup__grid">

@@ -518,7 +518,7 @@
   font-family: var(--font-bebas), sans-serif;
   color: #f5f5f4;
   margin: 0;
-  font-size: clamp(1.65rem, 1.9vw, 2.25rem);
+  font-size: clamp(25px, 1.9vw, 28px);
   line-height: 1.05;
   position: relative;
 }
@@ -885,8 +885,20 @@
 }
 
 /* Interactive ceramic-coating process — mirrors the live phase progression. */
+#faqs .page-ceramic-coating-117 {
+  display: block;
+  font-size: var(--font-size-h3);
+}
+@media (min-width: 1024px) {
+  #faqs .page-ceramic-coating-117 { font-size: 28px; }
+}
+
 #protocol [data-protocol-step] {
   cursor: pointer;
+}
+
+#protocol .page-ceramic-coating-064 {
+  align-items: center;
 }
 
 #protocol [data-protocol-step]:focus-visible {
@@ -942,8 +954,9 @@
   color: rgba(212, 212, 212, .7);
   transition: color .5s ease;
 }
-#protocol .page-ceramic-coating-062[data-protocol-step] h3,
-#protocol .page-ceramic-coating-070[data-protocol-step] h3 {
+#protocol .protocol-step-label {
+  display: block;
+  font-size: 25px;
   color: rgba(212, 212, 212, .8);
   transition: color .5s ease;
 }
@@ -951,12 +964,12 @@
 #protocol .page-ceramic-coating-070[data-protocol-step]:hover .page-ceramic-coating-072,
 #protocol .page-ceramic-coating-062[data-protocol-step].is-active .page-ceramic-coating-065,
 #protocol .page-ceramic-coating-070[data-protocol-step].is-active .page-ceramic-coating-072,
-#protocol .page-ceramic-coating-062[data-protocol-step].is-active h3,
-#protocol .page-ceramic-coating-070[data-protocol-step].is-active h3 {
+#protocol .page-ceramic-coating-062[data-protocol-step].is-active .protocol-step-label,
+#protocol .page-ceramic-coating-070[data-protocol-step].is-active .protocol-step-label {
   color: #e10600;
 }
-#protocol .page-ceramic-coating-062[data-protocol-step].is-active h3,
-#protocol .page-ceramic-coating-070[data-protocol-step].is-active h3 {
+#protocol .page-ceramic-coating-062[data-protocol-step].is-active .protocol-step-label,
+#protocol .page-ceramic-coating-070[data-protocol-step].is-active .protocol-step-label {
   color: #d4d4d4;
 }
 #protocol .page-ceramic-coating-062[data-protocol-step] > .page-ceramic-coating-064 > span:last-child,

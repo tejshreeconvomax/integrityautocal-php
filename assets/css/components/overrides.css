@@ -1,12 +1,34 @@
 /* Interactions restored by the standalone JavaScript controller. */
 #mobile-menu.is-open { opacity: 1; pointer-events: auto; }
 #mobile-menu.is-open ~ * { pointer-events: auto; }
+@media (max-width: 1023px) {
+  #mobile-menu .mobile-menu-005 { font-size: 2rem; line-height: 1.1; }
+}
+@media (max-width: 767px) {
+  #mobile-menu .mobile-menu-005 { font-size: 1.75rem; }
+}
 header button[aria-expanded="true"] span:first-child { transform: rotate(45deg); }
 header button[aria-expanded="true"] span:last-child { transform: rotate(-45deg); }
 #contact button[aria-pressed="true"] { border-color: #e10600; background: rgba(225,6,0,.2); color: #fff; }
 #contact button[aria-pressed="true"] > span:first-child { border-color: #e10600; background: #e10600; }
 #contact button[aria-pressed="true"] > span:first-child::after { content: '✓'; color: #fff; font-size: 14px; }
 .php-form-status { margin-top: 1rem; color: #fff; }
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .page-home-018 { display: none; }
+  #stats .page-home-107 { letter-spacing: .08em; word-spacing: normal; }
+  #reviews .page-home-133 { grid-column: span 9 / span 9; }
+  #reviews .page-home-183 { grid-column: span 3 / span 3; }
+}
+
+@media (max-width: 767px) {
+  .page-redondo-beach-064 .page-redondo-beach-065 { display: none; }
+  #stats .page-home-107 { letter-spacing: .06em; word-spacing: normal; }
+  #process .page-home-164 br,
+  #areas .service-areas-008 br,
+  #protect .page-home-134 br { display: none; }
+  #protect .page-home-214 { letter-spacing: .1em; }
+}
 
 /* CSS3 equivalents for the 404 page's layout. */
 .page-not-found-001 { min-height: 100vh; }

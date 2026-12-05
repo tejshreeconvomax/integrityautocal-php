@@ -53,6 +53,13 @@
 .contact-page-contactPage > section:last-of-type img {
   opacity: 0.5;
 }
+.contact-page-contactPage .page-contact-009 {
+  max-width: 1600px;
+}
+.contact-page-contactPage .page-contact-029,
+.contact-page-contactPage .page-contact-039 {
+  max-width: 1504px;
+}
 @media (max-width: 767px) {
   .contact-page-hero {
     min-height: min(640px, 100svh);
